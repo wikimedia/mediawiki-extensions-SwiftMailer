@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"swiftmailer-desc": "SwiftMailer کوں متبادل میلر دے طور تے فراہم کریندے",
+	"swiftmailer-smtp-error": "SwiftMailer کیتے SMTP ٹرانسپورٹ ترتیب ݙیوݨ اِچ غلطی: $1",
+	"swiftmailer-send-error": "SwiftMailer ورت کے ای میل بھیجݨ اِچ غلطی: $1"
+}
